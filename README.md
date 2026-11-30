@@ -1,8 +1,8 @@
 # Homebrew tap for AtAt
 
-[AtAt](https://atatapp.com/): Your agent, in any app.
+[AtAt](https://atatapp.com/) — `@ for people. @@ for AI.`
 
-Type `@@` in any Mac text field, ask your agent, and press Tab to put the answer at your cursor.
+Type `@@` in any Mac text field to call in Claude Code, Codex, your own API key, Ollama, or Siri AI. It sees your screen and puts the answer right where you were typing, without switching apps or copy-paste.
 
 ## Install
 
@@ -24,13 +24,13 @@ tap "xinyao27/tap"
 cask "atat"
 ```
 
-Requires an Apple silicon Mac on macOS Sequoia or later. AtAt updates itself after install.
+Requires an Apple silicon Mac on macOS 15 (Sequoia) or later. AtAt updates itself after install.
 
 ## What's inside
 
-- [Local models](https://atatapp.com/features/local-models): use Ollama or Siri AI as your agent's model, no API key
-- [Bring your own API key](https://atatapp.com/features/own-api-key): OpenAI, Anthropic, OpenRouter, or DeepSeek, stored in Keychain
-- [TabTab](https://atatapp.com/features/tabtab): AI autocomplete inside every Mac app
-- [Clipboard history](https://atatapp.com/features/clipboard-history), [screen capture](https://atatapp.com/features/screen-capture), and [selection actions](https://atatapp.com/features/selection-actions)
+- [Use Claude Code & Codex anywhere on Mac](https://atatapp.com/blog/introducing-atat): call your CLI agents, API keys, Ollama, or Siri AI in any app, or hand off with `⌘Return`
+- [Send screenshots to Claude Code on Mac](https://atatapp.com/blog/send-screenshot-to-claude-code-mac): capture areas, windows, or scrolling pages and hand them straight to your agent (or let Claude Code capture via [`atat-skill`](https://github.com/xinyao27/atat-skill))
+- [AtAt TabTab](https://atatapp.com/blog/tabtab-ai-autocomplete-mac): inline AI autocomplete in every Mac app using your own model
+- [Mac screenshot tool](https://atatapp.com/mac-screenshot-tool), [scrolling capture](https://atatapp.com/scrolling-screenshot-mac), [clipboard history](https://atatapp.com/blog/how-to-see-clipboard-history-mac), and [voice dictation](https://atatapp.com/blog/wispr-flow-alternative)
 
-Read the [manual](https://atatapp.com/manual) or [download the DMG](https://atatapp.com/download) instead.
+Prefer the direct installer? [Download the DMG](https://atatapp.com/download) or browse [AtAt extensions](https://atatapp.com/extensions).
