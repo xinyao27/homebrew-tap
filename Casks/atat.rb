@@ -4,7 +4,7 @@ cask "atat" do
 
   url "https://updates.atatapp.com/releases/#{version}/AtAt-#{version}.dmg"
   name "AtAt"
-  desc "Command palette for using terminal AI agents from any app"
+  desc "Mac AI assistant to call Claude Code, Codex, Ollama, or API keys in any app"
   homepage "https://atatapp.com/"
 
   livecheck do
