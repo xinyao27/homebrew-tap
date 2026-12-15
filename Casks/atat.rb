@@ -1,10 +1,10 @@
 cask "atat" do
-  version "2.6.0"
-  sha256 "4788b15e95c5d11b5bdadee603671d0182433b34763ef5e0cbdd717d2586fad0"
+  version "2.7.0"
+  sha256 "418d45e704c95e862e1d72b862791d265f4b23d9fed0d7bff3f5e4472971572e"
 
   url "https://updates.atatapp.com/releases/#{version}/AtAt-#{version}.dmg"
   name "AtAt"
-  desc "Mac AI assistant to call Claude Code, Codex, Ollama, or API keys in any app"
+  desc "AI assistant to call Claude Code, Codex, Ollama, or API keys in any app"
   homepage "https://atatapp.com/"
 
   livecheck do
