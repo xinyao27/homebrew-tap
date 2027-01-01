@@ -1,6 +1,6 @@
 cask "atat" do
-  version "2.7.0"
-  sha256 "418d45e704c95e862e1d72b862791d265f4b23d9fed0d7bff3f5e4472971572e"
+  version "3.0.0"
+  sha256 "53a258195ff500d1cf2342804176e95402a7cd797c7c8cd58047303bb19832fb"
 
   url "https://updates.atatapp.com/releases/#{version}/AtAt-#{version}.dmg"
   name "AtAt"
